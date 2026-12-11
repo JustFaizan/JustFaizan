@@ -1,55 +1,87 @@
-# Faizan Ahmed Khan
+# Hey, I'm Faizan 👋
 
-**B.Tech in Computer Science & Engineering (Data Science)** · IPS Academy, Indore  
-**B.A. (Hons) in English Literature** · IGNOU, New Delhi
-
-[LinkedIn](https://linkedin.com/in/khanfaizanahmed) · [Email](mailto:faizanahmedk09@gmail.com) · [GitHub](https://github.com/JustFaizan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/khanfaizanahmed)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:faizanahmedk09@gmail.com)
 
 ---
 
-### Overview
+I'm a third-year engineering student from Indore who builds things at the edge — and across the stack. I work on embedded AI systems, robotics, industrial IoT, and full-stack web platforms, while writing about technology, shooting photographs, and picking up new languages.
 
-Undergraduate researcher and systems builder focused on **edge AI**, **embedded robotics**, **industrial IoT**, and **security-hardened full-stack architectures**. My work centers on designing autonomous, fault-tolerant systems for resource-constrained environments—ranging from sub-megabyte microcontrollers and hospital mobile platforms to zero-trust institutional web infrastructure.
-
-Pursuing formal training in English Literature alongside Computer Science informs how I structure technical documentation, systems architecture papers, and quantitative narratives.
+I'm also studying English Literature alongside my CS degree, which probably explains why I care as much about *how* I communicate ideas as I do about the ideas themselves.
 
 ---
 
-### Selected Systems & Research
+## What I'm Working On
 
-#### [N.A.T.S.U.M.E.](https://github.com/JustFaizan/Project-N.A.T.S.U.M.E.) — Autonomous Hospital Welfare & Triage Platform
-*Edge Vision · Embedded Control · Human-Robot Interaction*  
-Designed a low-cost autonomous mobile unit for resource-constrained clinical wards without relying on LiDAR, pre-mapped environments, or cloud inference. Integrates YOLOv8 pose estimation, dual ESP32-CAM vision pipelines, ultrasonic failsafes, and deterministic state-machine control on an Arduino Uno R3 architecture.  
-*Awarded 1st Runner-Up in Robotics at the IPS Academy Inter-College Science Exhibition (2026).*
+🤖 **[N.A.T.S.U.M.E.](https://github.com/JustFaizan/Project-N.A.T.S.U.M.E.)** — A welfare robot for resource-constrained hospitals. No LiDAR, no cloud, no maps. Just vision, geometry, and the conviction that autonomous robotics should work for the hospitals that need it most.
 
-#### [ZANSHIN-DR](https://github.com/JustFaizan/zanshin-dr) — Offline Disaster-Resilience & Early-Warning Mesh
-*LoRa Mesh · Multi-Sensor Fusion · Orchestration Systems*  
-Built an orchestration-centric disaster response system (Smart India Hackathon) designed to close the operational gap between environmental alerts and verified field action. Fuses hydrological, seismic/vibration, and air-quality telemetry across ESP32-S3 LoRa nodes using a four-stage **Sense → Understand → Decide → Verify** pipeline graded against golden-hour benchmarks.
+⚙️ **[Eco-Twin](https://github.com/JustFaizan/Eco-Twin)** — Industrial predictive maintenance running entirely on a 520 KB microcontroller. Because most factories don't have cloud budgets.
 
-#### [Eco-Twin](https://github.com/JustFaizan/Eco-Twin) — Microcontroller-Native Predictive Maintenance
-*TinyML · Signal Processing · Industrial IoT*  
-Engineered a zero-cloud fault-detection node running directly on an ESP32 (520 KB SRAM) using MPU6050 vibration and ACS712 current telemetry. Performs on-device Fast Fourier Transform (FFT) spectral extraction and Isolation Forest anomaly scoring for legacy industrial machinery.
+🌊 **[ZANSHIN-DR](https://github.com/JustFaizan/zanshin-dr)** — Zero-latency Autonomous Network for Situational Hydrological Inundation and Disaster Response (SIH). An orchestration-centric disaster response system closing the gap between an alert and a verified field response through a Sense → Understand → Decide → Verify loop.
 
-#### [StudentDesk](https://github.com/JustFaizan/studentdesk) — Security-Hardened Academic Services Portal
-*PostgreSQL RLS · Serverless TypeScript · WebAssembly OCR* · [Live Deployment](https://studentdesk-ashy.vercel.app)  
-Replaced sequential, paper-based departmental clearance and certificate workflows with an edge-routed full-stack portal built on React 19, TanStack Start, and Supabase PostgreSQL 16. Enforces defense-in-depth via database Row Level Security (RLS), column-level privilege grants, HMAC-SHA-256 single-use OTPs, sliding-window rate limiting, and browser-isolated Tesseract.js WASM document verification.
+🎓 **[StudentDesk](https://github.com/JustFaizan/studentdesk)** ([Live](https://studentdesk-ashy.vercel.app)) — A secure, unified student services portal replacing sequential paper loops with parallel 10-checkpoint No-Dues clearances, client-side WebAssembly OCR proof verification, HMAC-bound OTPs, and PostgreSQL Row Level Security.
 
 ---
 
-### Technical Stack
+## What I Do
 
-| Domain | Technologies |
-| :--- | :--- |
-| **Machine Learning & Data** | Python, PyTorch, TensorFlow, Scikit-learn, OpenCV, YOLOv8, NumPy, Pandas, R |
-| **Embedded & Hardware** | C, C++, ESP32 / ESP32-CAM, Arduino, LoRa Mesh, TinyML, I2C/SPI/UART |
-| **Full-Stack & Cloud** | TypeScript, React 19, TanStack Start/Router, FastAPI, Node.js, Tailwind CSS, Vercel |
-| **Databases & Security** | PostgreSQL 16 (Row Level Security, Advisory Locks), Supabase, MySQL, Firebase, Zod, HMAC-SHA-256 |
-| **Documentation & Media** | LaTeX, Markdown, Figma, Adobe Lightroom, Premiere Pro |
+```
+Research          →  Edge AI · Embedded Systems · Healthcare Robotics · Industrial IoT
+Build             →  Full Stack · TypeScript · React · Python · C · ESP32 · Supabase
+Analyse           →  Data Science · EDA · ML Pipelines · Sensor Fusion
+Communicate       →  Science Writing · Documentation · Storytelling with Data
+Create            →  Photography · Video Editing · Design (Lightroom · Premiere · Figma)
+Learn             →  Currently: Mandarin 🀄 | Always: Something new
+```
 
 ---
 
-### Academic & Language Background
+## Tech Stack
 
-* **Engineering:** 3rd-Year B.Tech CSE (Data Science), IPS Academy, Institute of Engineering & Science, Indore (Affiliated to RGPV).
-* **Humanities:** B.A. Honours in English Literature, Indira Gandhi National Open University (IGNOU).
-* **Languages:** English, Hindi, Urdu, Arabic, and Mandarin Chinese (HSK).
+**AI / ML & Data**
+![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat&logo=TensorFlow&logoColor=white)
+![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black)
+
+**Full Stack & Databases**
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E)
+![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=flat&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase)
+![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white)
+![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white)
+
+**Embedded & Systems**
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white)
+![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat&logo=Arduino&logoColor=white)
+
+**Design & Creative**
+![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white)
+![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=flat&logo=Adobe%20Lightroom&logoColor=white)
+![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=flat&logo=Adobe%20Premiere%20Pro&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white)
+
+---
+
+## A Few Things About Me
+
+- 🎓 B.Tech CSE (Data Science) + B.A. Honours English Literature — simultaneously, yes
+- 📍 Indore, Madhya Pradesh
+- 🌐 English · Hindi · Urdu · Arabic · Mandarin
+- 💡 I think the most interesting problems live at the intersection of engineering and the humanities
+- 📷 I shoot photos when I'm not writing code
+- ✍️ I believe good documentation is as important as good code
+
+---
+
+*The most interesting question is usually the one nobody thought to ask.*
+
+[![](https://visitcount.itsvg.in/api?id=JustFaizan&icon=0&color=6)](https://visitcount.itsvg.in)
