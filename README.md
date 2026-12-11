@@ -6,11 +6,9 @@
 
 ---
 
-I'm a second-year engineering student from Indore who builds things at the edge — literally. I work on embedded AI systems, robots, and industrial IoT, but I'm equally at home writing about technology, shooting photographs, or picking up a new language.
+I'm a third-year engineering student from Indore who builds things at the edge — literally. I work on embedded AI systems, robots, and industrial IoT, but I'm equally at home writing about technology, shooting photographs, or picking up a new language.
 
 I'm also studying English Literature alongside my CS degree, which probably explains why I care as much about *how* I communicate ideas as I do about the ideas themselves.
-
-Right now I'm learning Mandarin. 你好.
 
 ---
 
@@ -64,7 +62,7 @@ Learn             →  Currently: Mandarin 🀄 | Always: Something new
 
 - 🎓 B.Tech CSE (Data Science) + B.A. Honours English Literature — simultaneously, yes
 - 📍 Indore, Madhya Pradesh
-- 🌐 English · Hindi · Urdu · Arabic · Mandarin (learning)
+- 🌐 English · Hindi · Urdu · Arabic · Mandarin
 - 💡 I think the most interesting problems live at the intersection of engineering and the humanities
 - 📷 I shoot photos when I'm not writing code
 - ✍️ I believe good documentation is as important as good code
