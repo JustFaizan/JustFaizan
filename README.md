@@ -13,13 +13,13 @@ I'm also studying English Literature alongside my CS degree, which probably expl
 
 ## What I'm Working On
 
-🤖 **[N.A.T.S.U.M.E.](https://github.com/JustFaizan/Project-N.A.T.S.U.M.E.)** — A welfare robot for resource-constrained hospitals. No LiDAR, no cloud, no maps. Just vision, geometry, and the conviction that autonomous robotics should work for the hospitals that need it most.
+🤖 **[N.A.T.S.U.M.E.](https://github.com/JustFaizan/natsume-amr-sim)** — An edge-native autonomous mobile robot for hospitals that need no beacons, markers or other installed infrastructure. Specified at TRL-3 with analytical models, a workflow simulation and a two-floor crowd simulation (simulation-only: no physical robot yet). Code and results are open: [DOI 10.5281/zenodo.25631660](https://doi.org/10.5281/zenodo.25631660).
 
 ⚙️ **[Eco-Twin](https://github.com/JustFaizan/Eco-Twin)** — Industrial predictive maintenance running entirely on a 520 KB microcontroller. Because most factories don't have cloud budgets.
 
 🌊 **[ZANSHIN-DR](https://github.com/JustFaizan/zanshin-dr)** — Zero-latency Autonomous Network for Situational Hydrological Inundation and Disaster Response (SIH). An orchestration-centric disaster response system closing the gap between an alert and a verified field response through a Sense → Understand → Decide → Verify loop.
 
-🎓 **[StudentDesk](https://github.com/JustFaizan/studentdesk)** ([Live](https://studentdesk-ashy.vercel.app)) — A secure, unified student services portal replacing sequential paper loops with parallel 10-checkpoint No-Dues clearances, client-side WebAssembly OCR proof verification, HMAC-bound OTPs, and PostgreSQL Row Level Security.
+🎓 **[StudentDesk](https://github.com/JustFaizan/studentdesk-public)** ([Live](https://studentdesk-ashy.vercel.app)) — A secure, unified student services portal replacing sequential paper loops with parallel 10-checkpoint No-Dues clearances, client-side WebAssembly OCR proof verification, HMAC-bound OTPs, and PostgreSQL Row Level Security.
 
 ---
 
@@ -45,6 +45,8 @@ Learn             →  Currently: Mandarin 🀄 | Always: Something new
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+![Folium](https://img.shields.io/badge/Folium-77B829?style=flat)
 
 **Full Stack & Databases**
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white)
@@ -57,11 +59,31 @@ Learn             →  Currently: Mandarin 🀄 | Always: Something new
 ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase)
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white)
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
+![TanStack](https://img.shields.io/badge/TanStack-FF4154?style=flat&logo=reactquery&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn/ui-000000?style=flat&logo=shadcnui&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat&logo=zod&logoColor=white)
+![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=flat&logo=webassembly&logoColor=white)
+![Resend](https://img.shields.io/badge/Resend-000000?style=flat&logo=resend&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
+
+**Simulation, Visualization & Research Tools**
+![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=flat&logo=scipy&logoColor=white)
+![Three.js](https://img.shields.io/badge/three.js-000000?style=flat&logo=threedotjs&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-45BA4B?style=flat&logo=playwright&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat&logo=latex&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05032.svg?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Mermaid](https://img.shields.io/badge/Mermaid-FF3670?style=flat&logo=mermaid&logoColor=white)
+![Zenodo](https://img.shields.io/badge/Zenodo-1682D4?style=flat&logo=zenodo&logoColor=white)
 
 **Embedded & Systems**
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white)
 ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat&logo=Arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white)
 
 **Design & Creative**
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white)
