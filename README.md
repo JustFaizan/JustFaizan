@@ -19,6 +19,8 @@ I'm also studying English Literature alongside my CS degree, which probably expl
 
 🌊 **[ZANSHIN-DR](https://github.com/JustFaizan/zanshin-dr)** — Zero-latency Autonomous Network for Situational Hydrological Inundation and Disaster Response (SIH). An orchestration-centric disaster response system closing the gap between an alert and a verified field response through a Sense → Understand → Decide → Verify loop.
 
+🚆 **[KIZUNA](https://github.com/sanyalankita12/KIZUNA)** — AI-powered block planning for railway maintenance, built as a team project. It coordinates maintenance requests with train operations, using explainable priority scoring, ML-based anomaly detection for maintenance risk, and CP-SAT optimization to group compatible work into joint blocks.
+
 🎓 **[StudentDesk](https://github.com/JustFaizan/studentdesk-public)** ([Live](https://studentdesk-ashy.vercel.app)) — A secure, unified student services portal replacing sequential paper loops with parallel 10-checkpoint No-Dues clearances, client-side WebAssembly OCR proof verification, HMAC-bound OTPs, and PostgreSQL Row Level Security.
 
 ---
